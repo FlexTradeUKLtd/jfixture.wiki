@@ -8,6 +8,7 @@ public class Order {
    public Iterable<String> previousOwners;
 }
 ```
+Objects with mutable, public fields obviously aren't recommended - but it keeps the example shorter here.
 
 # Object Creation
 Creating an object at runtime is as simple as using
