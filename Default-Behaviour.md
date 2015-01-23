@@ -62,7 +62,7 @@ The following is a table outlining the default behaviour of JFixture. This appli
     </tr>
     <tr>
       <td colspan="1">Enum</td>
-      <td colspan="1">Cycles through allowed Enum values</td>
+      <td colspan="1">Shuffles values and cycles through them</td>
     </tr>
     <tr>
       <td colspan="1">Type/Class</td>
