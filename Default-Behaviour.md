@@ -30,11 +30,11 @@ The following is a table outlining the default behaviour of JFixture. This appli
     </tr>
     <tr>
       <td colspan="1">Date</td>
-      <td colspan="1">Random; epoch-now</td>
+      <td colspan="1">Random; now +-2 years</td>
     </tr>
     <tr>
       <td colspan="1">Calendar</td>
-      <td colspan="1">Gregorian, random date; epoch-now</td>
+      <td colspan="1">Gregorian, random date; now +-2 years</td>
     </tr>
     <tr>
       <td colspan="1">Primitives</td>
