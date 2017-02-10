@@ -16,6 +16,7 @@
     - [Overriding values using a factory method](#overriding-values-using-a-factory-method)
     - [Overriding type with subtypes](#overriding-type-with-subtypes)
     - [Fluent customisations](#fluent-customisations)
+    - [Overriding properties of types](#overriding-properties-of-types)
     - [Repeat count](#repeat-count)
     - [Handling circular dependencies](#handling-circular-dependencies)
     - [Handling unresolvable requests](#handling-unresolvable-requests)
@@ -128,6 +129,13 @@ fixture.customise()
        .sameInstance(String.class, "foo")
        .useSubType(Iterable.class, LinkedList.class);
 ```
+
+## Overriding properties of types
+To set a specific value to be used in object setters you use a property customisation.
+```
+fixture.customise().propertyOf(Order.class, "size", 123);
+```
+This looks for a setter called `setSize` on the `Order` type and uses the value `123` instead of the default. All instances of `Order` will use this value.
 
 ## Repeat count
 To override the number of items inserted into collection types you set the repeat count.
