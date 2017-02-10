@@ -1,3 +1,28 @@
+<!-- TOC -->
+
+- [Introduction](#introduction)
+- [Object Creation](#object-creation)
+- [@Fixture Annotations](#fixture-annotations)
+    - [FixtureRule @Rule](#fixturerule-rule)
+    - [FixtureAnnotations](#fixtureannotations)
+- [Constrained Requests](#constrained-requests)
+    - [Range](#range)
+        - [Using @Fixture annotation](#using-fixture-annotation)
+        - [Using JFixture instance](#using-jfixture-instance)
+    - [FromList](#fromlist)
+        - [Using @Fixture annotation](#using-fixture-annotation-1)
+- [Customisation](#customisation)
+    - [Overriding all values of the same type](#overriding-all-values-of-the-same-type)
+    - [Overriding values using a factory method](#overriding-values-using-a-factory-method)
+    - [Overriding type with subtypes](#overriding-type-with-subtypes)
+    - [Fluent customisations](#fluent-customisations)
+    - [Repeat count](#repeat-count)
+    - [Handling circular dependencies](#handling-circular-dependencies)
+    - [Handling unresolvable requests](#handling-unresolvable-requests)
+    - [Tracing](#tracing)
+
+<!-- /TOC -->
+
 # Introduction
 Most of the following examples will use the Order class defined below to show how to use and customise JFixture.
 ```
